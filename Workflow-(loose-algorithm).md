@@ -1,7 +1,7 @@
 1. generate the "real" data, called df, three binary columns, _class_, _test1_, _test2_. 
 **Class is used to get the se's and sp's for the "real" data**. That way, the hui method can be checked against truth. 
 
-1. For practice, I used gen_data_bootstrap to show that if class is known, bootstrapping is a good way to make a synthetic data set. 
+1. For practice, I used gen_data_bootstrap to show that if class is known, bootstrapping is a good way to make a synthetic data set. In a paper be sure to note that bootstrapping is better than TVAE for the simple problems, but for the wisconsin dataset TVAE might be better.
 
 1. Next step, try it with estimated class propensities. But how to get class propensities??
 
