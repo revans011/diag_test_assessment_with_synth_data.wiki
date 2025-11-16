@@ -1,9 +1,11 @@
 1. generate the "real" data, called df, three binary columns, _class_, _test1_, _test2_. 
-**Class is used to get the se's and sp's for the "real" data**
+**Class is used to get the se's and sp's for the "real" data**. That way, the hui method can be checked against truth. 
 
-2a. In the real world we do no know class, but we need a rough idea of the class proportion so that we can make our synthetic dataset have a different class proportion for the hui model. 
+1. For practice, I used gen_data_bootstrap to show that if class is known, bootstrapping is a good way to make a synthetic data set. 
 
-2b. I use a simple bayesian model to do that, and the average the predicted class probabilities to estimate the class proportion. That way, I can pick something very different for the synthetic set. 
+1. In the real world we do no know class, but we need a rough idea of the class proportion so that we can make our synthetic dataset have a different class proportion for the hui model. 
+
+1. I use a simple bayesian model to do that, and the average the predicted class probabilities to estimate the class proportion. That way, I can pick something very different for the synthetic set. 
 
 3. then drop "latent_class_propostions" it is just a wild approximation (or perhaps use it in tvae)
 
