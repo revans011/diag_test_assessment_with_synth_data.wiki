@@ -3,8 +3,12 @@
 
 1. For practice, I used gen_data_bootstrap to show that if class is known, bootstrapping is a good way to make a synthetic data set. 
 
+1. Next step, try it with estimated class propensities. But how to get class propensities??
+
 1. In the real world we do no know class, but we need a rough idea of the class proportion so that we can make our synthetic dataset have a different class proportion for the hui model. 
 
+But If I'm doing that, why not just do a bayesian model??
+can I do empirical bayes??
 1. I use a simple bayesian model to do that, and the average the predicted class probabilities to estimate the class proportion. That way, I can pick something very different for the synthetic set. 
 
 3. then drop "latent_class_propostions" it is just a wild approximation (or perhaps use it in tvae)
